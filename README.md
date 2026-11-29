@@ -13,7 +13,7 @@ IT Inventory Staff · Computer Science Graduate (GPA 3.80) · Building Angular F
 ## 👨‍💻 About Me
 
 - 🔭 IT Inventory Staff at **PT Jumpwin Sports Indonesia** — IT infrastructure, network (MikroTik), CCTV, ERP (ECOUNT, SAP) & customs documentation (CEISA 4.0)
-- 🌱 Now building **Angular** frontend skills — portfolio, couples finance app & receipt maker already live
+- 🌱 Now building **Angular** frontend skills — portfolio, couples finance app, receipt maker & garment ERP already live
 - 📊 Data & dashboards: Excel / Google Sheets, Looker Studio, capacity planning & KPI monitoring (AHT, ART)
 - 🎓 S1 Computer Science, Universitas Semarang — **Cum Laude, GPA 3.80/4.00**
 - 💬 Open to **Junior Frontend Developer (Angular)**, **Data Analyst** & **Technical Support** roles — Semarang / Remote, full-time, freelance, or collaboration
@@ -23,6 +23,7 @@ IT Inventory Staff · Computer Science Graduate (GPA 3.80) · Building Angular F
 ## 🚀 Featured Projects
 
 - **[porto-rezi](https://github.com/rezipn/porto-rezi)** — Dark, bold Angular portfolio. Live: https://rezipn.github.io/porto-rezi/
+- **[zeerp](https://github.com/rezipn/zeerp)** — Web garment ERP for PT Jumpwin (Angular + Supabase): order → goods-in → warehouse → cutting → production → QC → finished goods, stock computed from a movement ledger. Live: https://rezipn.github.io/zeerp/
 - **[Nestly](https://github.com/rezipn/nestly)** — Couples budgeting & shared savings app (Angular + Supabase). Live: https://rezipn.github.io/nestly/
 - **[NotaZee](https://github.com/rezipn/nota-zee)** — Receipt & invoice maker with store tax, 8 templates, auto terbilang. Live: https://rezipn.github.io/nota-zee/
 - **[Bestie Bill](https://github.com/rezipn/bestie-bill)** — Receipt split-bill app (Angular + Node.js + OCR) — 🚧 work in progress.
