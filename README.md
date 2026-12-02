@@ -1,12 +1,18 @@
-# Rezi Palifta Nadaredo
+<h1 align="center">Rezi Palifta Nadaredo</h1>
 
-IT Inventory Staff · Computer Science Graduate (GPA 3.80) · Building Angular Frontend Skills · Data & ERP Systems
+<p align="center">
+  IT Inventory Staff · Computer Science Graduate (GPA 3.80) · Building Angular Frontend Skills · Data &amp; ERP Systems
+</p>
 
-📍 Semarang, Indonesia · 💼 PT Jumpwin Sports Indonesia
+<p align="center">
+  📍 Semarang, Indonesia · 💼 PT Jumpwin Sports Indonesia
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0dfc29?style=flat-square&logo=googlechrome&logoColor=white)](https://rezipn.github.io/porto-rezi/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reziipn)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rezipn)
+<p align="center">
+  <a href="https://rezipn.github.io/porto-rezi/"><img src="https://img.shields.io/badge/Portfolio-0dfc29?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/reziipn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/rezipn"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 ---
 
