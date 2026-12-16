@@ -37,19 +37,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-- **[zeerp](https://github.com/rezipn/zeerp)** — Web garment ERP for PT Jumpwin (Angular + Supabase): order → goods-in → warehouse → cutting → production per hour → QC → finished goods → shipping & invoice. Showcase: https://rezipn.github.io/zeerp-showcase/
-- **[porto-rezi](https://github.com/rezipn/porto-rezi)** — Animated React portfolio. Live: https://rezipn.github.io/porto-rezi-ms/
-- **[IDCPNS](https://github.com/rezipn/idcpns)** — CPNS SKD practice app (React + TypeScript), 110 questions & timed tryout. Live: https://rezipn.github.io/idcpns/
-- **[Nestly](https://github.com/rezipn/nestly)** — Couples budgeting & shared savings app (Angular + Supabase). Live: https://rezipn.github.io/nestly/
-- **[NotaZee](https://github.com/rezipn/nota-zee)** — Receipt & invoice maker with store tax, 8 templates, auto terbilang. Live: https://rezipn.github.io/nota-zee/
-- **[Bestie Bill](https://github.com/rezipn/bestie-bill)** — Receipt split-bill app (Angular + Node.js + OCR) — 🚧 work in progress.
-- **[ERP Garment](https://docs.google.com/spreadsheets/d/1WSKOyjbO1NnnI8hNEBpi5oA7vTTxuZwbUjUJ3EiIQME/edit)** — Google Sheets ERP: Barang Masuk → Cutting → Produksi → Finishing → Finish Good.
-- **[Dhiaz Catering](https://github.com/rezipn/DhiazCatering)** — Laravel catering ordering app (undergraduate thesis).
-
----
-
 ## 🧰 Tech Stack
 
 <table>
