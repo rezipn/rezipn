@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Thanks for stopping by — happy shipping!">
+  <defs>
+    <linearGradient id="waveBack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#071a4d"/>
+      <stop offset="0.55" stop-color="#0b3b8f"/>
+      <stop offset="1" stop-color="#0e7fb8"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#041233"/>
+      <stop offset="0.45" stop-color="#0a2f7a"/>
+      <stop offset="0.78" stop-color="#0b6fae"/>
+      <stop offset="1" stop-color="#12b5d9"/>
+    </linearGradient>
+    <style>
+      .back { animation: driftBack 11s linear infinite; }
+      .front { animation: driftFront 7s linear infinite; }
+      .thanks { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 19px; font-weight: 700; fill: #e6edf3; }
+      @keyframes driftBack { from { transform: translateX(-600px); } to { transform: translateX(0); } }
+      @keyframes driftFront { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+    </style>
+  </defs>
+  <text class="thanks" x="600" y="42" text-anchor="middle">Thanks for stopping by — happy shipping! 🚢</text>
+  <g class="back" opacity="0.55"><path d="M0,108 C100,86 200,86 300,108 C400,130 500,130 600,108 C700,86 800,86 900,108 C1000,130 1100,130 1200,108 C1300,86 1400,86 1500,108 C1600,130 1700,130 1800,108 C1900,86 2000,86 2100,108 C2200,130 2300,130 2400,108 L2400,180 L0,180 Z" fill="url(#waveBack)"/></g>
+  <g class="front" opacity="0.96"><path d="M0,124 C100,106 200,106 300,124 C400,142 500,142 600,124 C700,106 800,106 900,124 C1000,142 1100,142 1200,124 C1300,106 1400,106 1500,124 C1600,142 1700,142 1800,124 C1900,106 2000,106 2100,124 C2200,142 2300,142 2400,124 L2400,180 L0,180 Z" fill="url(#waveFront)"/></g>
+</svg>
