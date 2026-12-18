@@ -9,7 +9,7 @@
 
 - 🔭 I'm currently working as **IT Inventory Staff** at **PT Jumpwin Sports Indonesia** — IT infrastructure, network (MikroTik), CCTV, ERP (ECOUNT, SAP) & customs documentation (CEISA 4.0)
 - 🌱 I'm currently building **[zeerp](https://rezipn.github.io/zeerp-showcase/)**, a garment ERP for a real factory floor — orders & BOM, cutting, production per hour, QC, warehouse, shipping & invoice
-- 🤝 I'm available for freelancing — custom web apps, ERP & dashboards, starting from **Rp10 jutaan**, scoped to your modules and timeline
+- 🤝 I'm available for freelancing — custom web apps, ERP & dashboards, scoped to your modules and timeline
 - 🌱 I'm currently learning **Angular, React, TypeScript** & web animation (GSAP)
 - 💬 Ask me about **Angular, React, Supabase, ERP systems & Excel dashboards**
 - 📫 How to reach me **reziipn@gmail.com** · [WhatsApp](https://wa.me/6282324164965)
