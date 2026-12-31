@@ -78,7 +78,6 @@
 
 </div>
 
-<p align="center"><sub>Also day to day: Excel dashboards · ECOUNT / SAP · CEISA 4.0 · Dahua CCTV</sub></p>
 
 ---
 
