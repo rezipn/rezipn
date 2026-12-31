@@ -82,17 +82,6 @@
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center"><img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=rezipn&show_icons=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=6C3AED&hide_border=true&border_radius=12" /></p>
-<p align="center"><img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezipn&layout=compact&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&hide_border=true&border_radius=12" /></p>
-
-<p align="center"><img alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rezipn&background=0d1117&stroke=1a1b4b&ring=6C3AED&fire=6C3AED&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=8b949e&dates=8b949e&hide_border=true&border_radius=12" /></p>
-
----
-
 <p align="center"><strong>IT Inventory</strong> · <strong>Data &amp; ERP Systems</strong> · <strong>Now Building Angular &amp; React Frontend Skills</strong></p>
 
-<p align="center">Thanks for stopping by — happy shipping! 🚢</p>
-
-<p align="center"><img src="./assets/footer-wave.svg" width="100%" alt="Thanks for stopping by — happy shipping!" /></p>
+<p align="center"><img src="./assets/footer-wave.svg" width="100%" alt="Footer wave" /></p>
