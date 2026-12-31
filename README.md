@@ -7,11 +7,10 @@
   <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
 </a>
 
-- 🔭 I'm currently working as **IT Inventory Staff** at **PT Jumpwin Sports Indonesia** — IT infrastructure, network (MikroTik), CCTV, ERP (ECOUNT, SAP) & customs documentation (CEISA 4.0)
+- 🔭 IT Inventory & Infrastructure — MikroTik, CCTV, ERP (ECOUNT/SAP), and CEISA 4.0 customs documentation
 - 🌱 I'm currently building **[zeerp](https://rezipn.github.io/zeerp-showcase/)**, a garment ERP for a real factory floor — orders & BOM, cutting, production per hour, QC, warehouse, shipping & invoice
 - 🤝 I'm available for freelancing — custom web apps, ERP & dashboards, scoped to your modules and timeline
-- 🌱 I'm currently learning **Angular, React, TypeScript** & web animation (GSAP)
-- 💬 Ask me about **Angular, React, Supabase, ERP systems & Excel dashboards**
+- 🌱 Building with Angular, React, TypeScript & GSAP web animation
 - 📫 How to reach me **reziipn@gmail.com** · [WhatsApp](https://wa.me/6282324164965)
 - 📄 Know about my experiences at my [Portfolio](https://rezipn.github.io/porto-rezi-ms/)
 
