@@ -80,6 +80,5 @@
 
 ---
 
-<p align="center"><strong>IT Inventory</strong> · <strong>Data &amp; ERP Systems</strong> · <strong>Now Building Angular &amp; React Frontend Skills</strong></p>
 
 <p align="center"><img src="./assets/footer-wave.svg" width="100%" alt="Footer wave" /></p>
