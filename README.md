@@ -1,18 +1,12 @@
-<h1 align="center">Hi 👋, I'm <a href="https://rezipn.github.io/porto-rezi-ms/" target="blank">Rezi Palifta Nadaredo</a></h1>
-<h3 align="center">IT Inventory Staff · Custom Web Apps, ERP & Operational Dashboards from Semarang, Indonesia 🇮🇩</h3>
+### Hi, I'm Rezi
+IT Inventory & Infrastructure · Web Developer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rezipn&label=Profile%20views&color=0e75b6&style=flat" alt="rezipn" /> </p>
+- **Infrastructure:** MikroTik, CCTV, ERP (ECOUNT/SAP), CEISA 4.0
+- **Building:** [zeerp](https://rezipn.github.io/zeerp/), a garment ERP demo with dummy data (orders, BOM, production, QC, warehouse, invoicing)
+- **Stack:** Angular, React, TypeScript, GSAP
+- **Freelance:** Web apps, ERP and dashboards
 
-<a target="_blank" align="center">
-  <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
-</a>
-
-- 🔭 IT Inventory & Infrastructure — MikroTik, CCTV, ERP (ECOUNT/SAP), and CEISA 4.0 customs documentation
-- 🌱 I'm currently building **[zeerp](https://rezipn.github.io/zeerp-showcase/)**, a garment ERP for a real factory floor — orders & BOM, cutting, production per hour, QC, warehouse, shipping & invoice
-- 🤝 I'm available for freelancing — custom web apps, ERP & dashboards, scoped to your modules and timeline
-- 🌱 Building with Angular, React, TypeScript & GSAP web animation
-- 📫 How to reach me **reziipn@gmail.com** · [WhatsApp](https://wa.me/6282324164965)
-- 📄 Know about my experiences at my [Portfolio](https://rezipn.github.io/porto-rezi-ms/)
+[Portfolio](https://rezipn.github.io/porto-rezi/) · [Email](mailto:reziipn@gmail.com)
 
 <br/>
 <h3 align="center"> <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h3>
